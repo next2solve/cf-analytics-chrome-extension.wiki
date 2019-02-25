@@ -40,7 +40,7 @@
 ```
     git fetch upstream
 ```
-- Merge to local master with remote upstream master
+- Merge local master with remote upstream master
 ```
     git merge upstream/master
 ```
