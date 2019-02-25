@@ -33,3 +33,18 @@
 
 - Add some description explaining the changes if required
 - In case of UI change, add explanatory screenshot/gif
+
+## Keep everything in sync
+
+- Fetch latest from upstream
+```
+    git fetch upstream
+```
+- Merge to local master with remote upstream master
+```
+    git merge upstream/master
+```
+- Push them to remote origin
+```
+    git push origin master
+```
