@@ -3,8 +3,14 @@
 - Fork the repo to your profile
 
 ![](https://github.com/SakibulMowla/cf-analytics-chrome-extension/blob/contribution-wiki/wiki-images/Fork.JPG)
-- Clone your forked repo: `git clone https://github.com/<your_profile>/cf-analytics-chrome-extension.git`
-- Set the main repo as remote upstream: `git remote add upstream https://github.com/next2solve/cf-analytics-chrome-extension.git`
+- Clone your forked repo: 
+```
+git clone https://github.com/<your_profile>/cf-analytics-chrome-extension.git
+```
+- Set the main repo as remote upstream:
+```
+git remote add upstream https://github.com/next2solve/cf-analytics-chrome-extension.git
+```
 - Now if you run `git remote -v`, you should find your fork as remote origin and organization's repo as remote upstream
 ```
     git remote -v
